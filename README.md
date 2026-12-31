@@ -1,2 +1,2 @@
 # MedJianDu
-this is a han-dynasty bamboo slips dataset
+This is a han-dynasty bamboo slips dataset.
